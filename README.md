@@ -19,10 +19,3 @@ A hand-drawn pixel cat platformer. Explore maze-like stages, collect stars and r
 
 Hold Roll while standing and tap Jump to charge a spin dash.
 
-## Run it
-Open `index.html` in a browser. No install or build step. The font loads from Google Fonts and needs internet.
-
-## Publish with GitHub Pages
-1. Create a public repository and upload `index.html` and `README.md`.
-2. Open **Settings → Pages**, choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
-3. After a minute or two, visit `https://USERNAME.github.io/REPO/`.
